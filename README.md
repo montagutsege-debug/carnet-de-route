@@ -23,7 +23,9 @@ Le dossier `mac/` contient une vraie application Mac « Carnet de Route » (macO
 
 1. Ouvrez `mac/CarnetDeRoute.xcodeproj` (double-clic) : Xcode s'ouvre.
 2. Cliquez sur ▶︎ (ou Cmd+R). L'application se construit et s'ouvre. Aucun compte Apple payant n'est nécessaire.
-3. Pour la garder : dans Xcode, panneau de gauche, dossier **Products**, clic droit sur **Carnet de Route.app** → **Show in Finder**, puis glissez l'app dans **Applications**.
+3. À chaque ▶︎, Xcode copie aussi l'app à jour dans **Applications** (sauf si elle y est ouverte à ce moment : quittez-la et relancez ▶︎).
+
+Pour pouvoir la modifier plus tard, rangez le dossier du projet à un endroit fixe (par exemple **Documents/carnet-de-route**) et ouvrez toujours `mac/CarnetDeRoute.xcodeproj` depuis ce dossier. L'app dans Applications sert à l'utiliser ; le dossier du projet sert à la modifier.
 
 À savoir :
 - Le carnet de l'application Mac est séparé de celui du navigateur. Pour y reprendre vos fiches : **Sauvegarder (.json)** dans le navigateur, puis **Restaurer** dans l'application Mac.
